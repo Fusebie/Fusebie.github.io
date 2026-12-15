@@ -6,10 +6,22 @@ var backgroundImagePaths = ["Assets/images/backgrounds/corridor.png",
                             "Assets/images/backgrounds/corridor.gif"
                             ];
                             
-                            var headerContainer = document.getElementById("header-container");
-                            // var h1_Fusebie = document.getElementById("h1-fusebie");
-                            // var h2_welcome = document.getElementById("h2-welcome");
-                            
+var headerContainer = document.getElementById("header-container");
+// var h1_Fusebie = document.getElementById("h1-fusebie");
+// var h2_welcome = document.getElementById("h2-welcome");
+
+const span = document.getElementById("SpanText-gamedev");
+const originalText = span.textContent;
+const hoverText = span.getAttribute('data-hover');
+
+span.addEventListener('mouseenter', () => {
+    span.textContent = hoverText
+    span.style.color = "beige";
+});
+span.addEventListener('mouseleave', () => {
+    span.textContent = originalText;
+    span.style.color = "black";
+});
 
 function SetRandomTheme()
 {
