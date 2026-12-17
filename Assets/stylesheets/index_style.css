@@ -146,17 +146,22 @@
     display: flex;
     align-items: stretch;
     gap: 2vw;
-    justify-content: center;
+    flex-direction: column;
     margin-top: 6.7vw;
-    background: black;
+    background: rgb(20, 20, 20);
     width: 100%;
-    height: 14.7vw;
+    height: fit-content;
     margin-bottom: 0%;
 }
+#footerLower {
+
+}
+
 
 #sm-links-container {
     display: flex;
-    align-items: stretch;
+    justify-content: center;
+    flex-direction: row;
     gap: 3.4vw;
 }
 
@@ -298,8 +303,9 @@
 }
 
 .i-have-no-idea-what-this-is {
+    margin: 0 0 0 0;
     color: rgb(225, 225, 225);
-    font-size: 1vw;
+    font-size: .9vw;
 }
 
 /* images */
