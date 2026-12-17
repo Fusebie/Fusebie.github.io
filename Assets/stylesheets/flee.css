@@ -1,0 +1,125 @@
+#body {
+    background-color: rgb(27, 27, 27);
+}
+
+#header-container {
+    height: 30vw;
+    width: 100%;
+    background-image: none;
+}
+
+#header-container {
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(/Assets/images/gameScreenies/flee/flee.png);
+    background-color: rgb(46, 25, 25);
+    background-size: 70vw;
+}
+#aboutAndMediaBox {
+    display: flex;
+    flex-direction: row;
+}
+
+#aboutBox {
+    background-color: rgb(50, 50, 84);
+    margin-left: 14.7vw;
+    padding: 0.3vw;
+    width: 50vw;
+}
+#mediaBox {
+    width: 30vw;
+}
+
+/* text */
+#h1-pageTitle {
+    font-size: 4vw;
+    color: rgb(230,230,230);
+    margin-left: 3vw;
+    margin-top: 5vw;
+    font-family: monospace;
+}
+
+#h1-pageHeader {
+    font-size: 4vw;
+    color: rgb(225, 225, 225);
+    margin-left: 14.7vw;
+    font-family: sans-serif;
+    margin-top: 16vw;
+    font-weight: 10;
+}
+
+#p-tagline {
+    font-size: 1.2vw;
+    color: rgb(225, 225, 225);
+    font-family: sans-serif;
+    margin-left: 14.7vw;
+    margin-top: 6vw;
+    margin-bottom: 0.2vw;
+    font-weight: 100;
+}
+
+#p-taglinefunny {
+    font-size: 1vw;
+    color: rgb(225, 225, 225);
+    margin-top: 0;
+    margin-left: 14.7vw;
+    font-weight: 100;
+    font-family: sans-serif;
+}
+
+#p-aboutHeader {
+    margin-top: 0vw;
+    font-size: 2vw;
+    color: rgb(225, 225, 225);
+    font-weight: 100;
+    font-family: sans-serif;
+}
+
+#p-about {
+    margin-top: 1vw;
+    font-size: 1.1vw;
+    color: rgb(225, 225, 225);
+    font-weight: 100;
+    font-family: sans-serif;
+}
+
+#p-featuresHeader {
+    margin-top: 2vw;
+    font-size: 2vw;
+    color: rgb(225, 225, 225);
+    font-weight: 100;
+    font-family: sans-serif;
+}
+
+.link {
+    color: lightblue;
+    text-decoration: none;
+}
+.gameImg {
+    width: 100%;
+    height: auto;
+}
+
+#downloadButton {
+    height: 3vw;
+    width: 9vw;
+    margin-left: 1.5vw;
+    background-color: rgb(149, 68, 68);
+    border: 1px solid black;
+}
+#downloadButtonDisabled {
+    height: 3vw;
+    width: 9vw;
+    margin-left: 1.5vw;
+    background-color: rgb(51, 51, 51);
+    border: 1px solid black;
+}
+
+#downloadButton:hover {
+    background-color: rgb(130, 60, 60);
+}
+#downloadButton:active {
+    background-color: rgb(105, 49, 49);
+    border: 1px solid white;
+}

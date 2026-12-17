@@ -1,3 +1,12 @@
+@font-face {
+    font-family: 'Minecraft';
+    src: url(/Assets/fonts/MinecraftRegular-Bmg3.otf);
+}
+@font-face {
+    font-family: pixelFont;
+    src: url(/Assets/fonts/vcr_osd_mono/VCR_OSD_MONO_1.001.ttf);
+}
+
 .body {
     background-color: rgb(27, 27, 27);
 }
@@ -6,16 +15,87 @@
     display: flex;
     align-items: stretch;
 }
-#project2-box {
-    margin-top: 23vw;
+#gamesBox {
+    display: flex;
+    gap: 1vw;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 2vw;
+    margin-left: 1.5vw;
+    height: fit-content;
+    width: 85%;
+    border: 0.3vw solid rgb(210, 210, 210);
+    border-radius: 1vw;
 }
 
-#project3-box {
-    margin-top: 23vw;
+.gamesPageLink {
+    text-decoration: none;
 }
-#project4-box {
-    margin-top: 23vw;
+.gameCard {
+    height: 23vw;
+    width: 24.8vw;
+    border: .2vw solid rgb(210, 210, 210);
+    border-radius: 0.4vw;
+    padding: 1vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
 }
+
+.gameCard:hover {
+    height: 23.5vw;
+    width: 25.3vw;
+    border: .2vw solid rgb(210, 210, 210);
+    background-color: rgba(135, 227, 255, 0.367);
+    border-radius: 0.4vw;
+    padding: 1vw;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+#gameCard_catWGun:hover {
+    background-color: rgba(177, 114, 255, 0.379);
+}
+#gameCard_velocityBean:hover {
+    background-color: rgb(207, 76, 0);
+}
+#gameCard_places:hover {
+    background-color: rgba(255, 232, 60, 0.379);
+}
+#gameCard_flee:hover {
+    background-color: rgb(79, 33, 33);
+}
+#gameCard_roseQuest:hover {
+    background-color: rgba(255, 255, 255, 0.466);
+}
+
+.gameCardCoverImage {
+    height: 80%;
+    width: 98%;
+}
+
+.gameCardTitle {
+    font-family: 'Courier New', Courier, monospace;
+    font-style: normal;
+    color: rgb(210, 210, 210);
+    font-size: 2vw;
+    margin-top: 0.5vw;
+    margin-bottom: 0.2vw;
+    font-family: sans-serif;
+}
+#gameCardTitle_Cat {
+    font-family: "Minecraft";
+    font-size: 3vw;
+}
+#gameCardTitle_places {
+    font-family: pixelFont;
+    font-size: 2vw;
+    font-weight: 400;
+}
+
 
 .game-description-box {
     margin-left: 1.1vw;
@@ -33,49 +113,7 @@
     margin-left: 7vw;
 }
 
-#h1-velocityBean {
-    color: rgb(132, 0, 232);
-    font-family: sans-serif;
-    font-size: 3vw;
-    margin-left: 2vw;
-}
 
-#h1-cat {
-    color: rgb(243, 243, 243);
-    font-family: sans-serif;
-    font-size: 3vw;
-    margin-left: 2vw;
-}
-
-.h1-projectName {
-    color: rgb(63, 204, 255);
-    font-family: sans-serif;
-    font-size: 3vw;
-    margin-left: 2vw;
-}
-
-.h1-about-proj {
-    color: rgb(225, 225, 225);
-    font-family: monospace;
-    font-size: 3vw;
-    margin-left: 3vw;
-}
-
-.h1-downloadPrompt {
-    color: rgb(0, 235, 252);
-    font-family: monospace;
-    font-size: 1.8vw;
-    margin-left: 1.1vw;
-}
-
-.p-game-description {
-    margin-left: 1.2vw;
-    font-size: 1vw;
-    padding: 1vw;
-    color: rgb(225, 225, 225);
-    font-family:sans-serif;
-    background-color: black;
-}
 .p-discordPromo {
     margin-left: 1.2vw;
     font-size: 1.1vw;
@@ -105,63 +143,3 @@
 .project-game-download-button:hover {
     background: rgb(0, 102, 255);
 } */
-
-.image-slide-left {
-    height: 20px; 
-}
-
-.image-slide-right {
-    height: 50px;
-}
-
-.image-slide-leftbtn {
-    background-color: rgb(140, 0, 255);
-    margin-left: 20px;
-}
-.image-slide-rightbtn {
-    background-color: rgb(140, 0, 255);
-    margin-left: 20px;
-}
-.image-slide-leftbtn:hover {
-    background-color: rgba(140, 0, 255, 0.774);
-    margin-left: 20px;
-}
-.image-slide-rightbtn:hover {
-    background-color: rgba(140, 0, 255, 0.774);
-    margin-left: 20px;
-}
-/* Images */
-
-#useless-game-poster {
-    height: 400px;
-    width: 740px;
-    margin-left: 20px;
-}
-
-.img-1 {
-    width: 400px;
-    height: 220px;
-}
-.VNM-poster {
-    margin-top: 10px;
-    margin-left: 50px;
-    width: 650px;
-}
-.i-have-no-idea-what-this-is {
-    color: rgb(225, 225, 225);
-}
-
-/* embed */
-
-.ItchEmbed {
-    margin-left: 3vw;
-    height: 15vw;
-    width: 47vw;
-}
-
-.ytEmbed-gameplay-video
-{
-    margin-left: 3vw;
-    height: 24vw; 
-    width: 40vw;
-}
