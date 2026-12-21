@@ -25,7 +25,7 @@
     height: fit-content;
     width: fit-content;
     max-width: 88%;
-    border: 0.3vw solid rgb(210, 210, 210);
+    border: 0.3vw solid rgb(180, 180, 180);
     border-radius: 1vw;
 }
 
@@ -35,7 +35,7 @@
 .gameCard {
     height: 23vw;
     width: 24.8vw;
-    border: .2vw solid rgb(210, 210, 210);
+    border: .2vw solid rgb(160, 160, 160);
     border-radius: 0.4vw;
     padding: 1vw;
     display: flex;
@@ -121,10 +121,14 @@
     color: rgb(225, 225, 225);
     font-family:sans-serif;
     width: 60vw;
-    background-color: black;
+    background-color: rgb(36, 51, 61);
     padding: 1vw;
 }
 
+.link {
+    text-decoration: none;
+    color: rgb(0, 83, 207);
+}
 /* buttons */
 
 
